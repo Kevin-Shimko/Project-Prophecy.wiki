@@ -2,19 +2,19 @@
 
 Table of Contents
 
-# Abstract
+Abstract
 
-# Project Description
+Project Description
 
-# User Stories
+User Stories
 
-# Design Diagrams
+Design Diagrams
 
-# Task Lists
+Task Lists
 
-# Timeline
+Timeline
 
-# Effort Matrix
+Effort Matrix
 
 ABET Concerns Essay
 
@@ -28,12 +28,12 @@ Self-Assessment Essays
 
 * Sam Zdolshek
 
-# Professional Biographies
+Professional Biographies
 
-Kevin Shimko
+* Kevin Shimko
 
-Scott Welsh
+* Scott Welsh
 
-Sam Zdolshek
+* Sam Zdolshek
 
-# Budget
+Budget
