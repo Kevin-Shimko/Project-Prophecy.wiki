@@ -34,4 +34,6 @@ Professional Biographies
 
 * [Sam Zdolshek](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Professional-Bios/ProfessionalBiography.md)
 
-Budget
+[Budget](https://github.com/Kevin-Shimko/Project-Prophecy/wiki/Budget)
+
+[Hour Log](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Hour-Log.pdf)
