@@ -16,7 +16,7 @@ Table of Contents
 
 [ABET Concerns Essay](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/ABET-Constraint-Essay.pdf)
 
-Slideshow
+[Slideshow](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Slideshow%20Slides.pdf)
 
 Self-Assessment Essays
 
