@@ -2,38 +2,36 @@ Home
 
 Table of Contents
 
-Abstract
+[Abstract](https://github.com/Kevin-Shimko/Project-Prophecy/wiki/Abstract)
 
-Project Description
+[Project Description](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Project-Description.md)
 
-User Stories
+[User Stories](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Design-Diagrams/User-Stories.md)
 
-Design Diagrams
+[Design Diagrams](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Design-Diagrams/Design-Diagrams.pdf)
 
-Task Lists
+[Task Lists](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Tasklist.md)
 
-Timeline
+[Timeline & Effort Matrix](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Milestones-Timeline-EffortMatrix.pdf)
 
-Effort Matrix
-
-ABET Concerns Essay
+[ABET Concerns Essay](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/ABET-Constraint-Essay.pdf)
 
 Slideshow
 
 Self-Assessment Essays
 
-* Kevin Shimko
+* [Kevin Shimko](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Assignment-3/Capstone%20Self-Assessment%20-%20Kevin%20Shimko.pdf)
 
-* Scott Welsh
+* [Scott Welsh](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Assignment-3/Capstone%20Self%20Assement%20Scott%20Welsh.pdf)
 
-* Sam Zdolshek
+* [Sam Zdolshek](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Assignment-3/Capstone%20Self-Assessment%20-%20Sam%20Zdolshek.pdf)
 
 Professional Biographies
 
-* Kevin Shimko
+* [Kevin Shimko](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Professional-Bios/Kevin-Shimko.md)
 
-* Scott Welsh
+* [Scott Welsh](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Professional-Bios/Senior%20Design%20Bio%202.md)
 
-* Sam Zdolshek
+* [Sam Zdolshek](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Professional-Bios/ProfessionalBiography.md)
 
 Budget
