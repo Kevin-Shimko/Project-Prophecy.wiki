@@ -1,5 +1,3 @@
-Home
-
 [Abstract](https://github.com/Kevin-Shimko/Project-Prophecy/wiki/Abstract)
 
 [Project Description](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Project-Description.md)
