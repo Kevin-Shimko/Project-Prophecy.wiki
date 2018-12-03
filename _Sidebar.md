@@ -16,17 +16,17 @@ Table of Contents
 
 # Effort Matrix
 
-# ABET Concerns Essay
+ABET Concerns Essay
 
-# Slideshow
+Slideshow
 
-# Self-Assessment Essays
+Self-Assessment Essays
 
-Kevin Shimko
+* Kevin Shimko
 
-Scott Welsh
+* Scott Welsh
 
-Sam Zdolshek
+* Sam Zdolshek
 
 # Professional Biographies
 
