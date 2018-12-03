@@ -1,0 +1,1 @@
+There has not been any expenses to date (12/5/2018)
