@@ -6,17 +6,17 @@
 
 [User Manual](link)
 
-[Final Presentation](link)
+[Final Presentation](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Feb%2020%20Presentation.pdf)
 
-[Expo Poster](link)
+[Expo Poster](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/FINAL-Prophecy-Poster-Shimko-Welsh-Zdolshek.pdf)
 
 Self-Assessment Essays
 
-* [Kevin Shimko](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Assignment-3/Capstone%20Self-Assessment%20-%20Kevin%20Shimko.pdf)
+* [Kevin Shimko](link)
 
-* [Scott Welsh](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Assignment-3/Capstone%20Self%20Assement%20Scott%20Welsh.pdf)
+* [Scott Welsh](link)
 
-* [Sam Zdolshek](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Assignment-3/Capstone%20Self-Assessment%20-%20Sam%20Zdolshek.pdf)
+* [Sam Zdolshek](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Self-Assessment%20-%20Sam%20Zdolshek.pdf)
 
 [Hour Log](link)
 
