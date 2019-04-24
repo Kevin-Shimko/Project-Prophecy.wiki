@@ -1,6 +1,6 @@
 [Abstract](https://github.com/Kevin-Shimko/Project-Prophecy/wiki/Abstract)
 
-[User Interface Specification *](link)
+[User Interface Specification](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/UI%20Specification.pdf)
 
 [Test Plan and Results *](link)
 
@@ -14,7 +14,7 @@ Self-Assessment Essays
 
 * [Kevin Shimko](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Self-Assessment%20-%20Kevin%20Shimko.pdf)
 
-* [Scott Welsh *](link)
+* [Scott Welsh](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Final%20Self%20Assesment%20-%20Scott%20Welsh.pdf)
 
 * [Sam Zdolshek](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Self-Assessment%20-%20Sam%20Zdolshek.pdf)
 
