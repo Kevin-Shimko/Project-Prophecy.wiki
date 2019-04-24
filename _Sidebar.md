@@ -2,7 +2,7 @@
 
 [User Interface Specification](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/UI%20Specification.pdf)
 
-[Test Plan and Results *](link)
+[Test Plan and Results](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Test%20Plans.pdf)
 
 [User Manual](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/User%20Manual.pdf)
 
