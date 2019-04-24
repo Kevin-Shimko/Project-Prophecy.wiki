@@ -2,7 +2,7 @@
 
 [User Interface Specification *](link)
 
-[Test Plan and Results](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Spring%20Hours.pdf)
+[Test Plan and Results *](link)
 
 [User Manual](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/User%20Manual.pdf)
 
@@ -18,6 +18,6 @@ Self-Assessment Essays
 
 * [Sam Zdolshek](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Self-Assessment%20-%20Sam%20Zdolshek.pdf)
 
-[Hour Log *](link)
+[Hour Log](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Spring%20Hours.pdf)
 
 [Budget](https://github.com/Kevin-Shimko/Project-Prophecy/wiki/Budget)
