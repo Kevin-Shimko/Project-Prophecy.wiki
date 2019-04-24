@@ -12,7 +12,7 @@
 
 Self-Assessment Essays
 
-* [Kevin Shimko](link)
+* [Kevin Shimko](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Self-Assessment%20-%20Kevin%20Shimko.pdf)
 
 * [Scott Welsh](link)
 
