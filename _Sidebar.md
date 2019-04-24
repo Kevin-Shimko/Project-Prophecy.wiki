@@ -4,7 +4,7 @@
 
 [Test Plan and Results *](link)
 
-[User Manual *](link)
+[User Manual]https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/User%20Manual.pdf
 
 [Final Presentation](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Feb%2020%20Presentation.pdf)
 
