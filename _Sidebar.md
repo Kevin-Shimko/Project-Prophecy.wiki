@@ -2,7 +2,7 @@
 
 [User Interface Specification *](link)
 
-[Test Plan and Results *](link)
+[Test Plan and Results](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/Spring%20Hours.pdf)
 
 [User Manual](https://github.com/Kevin-Shimko/Project-Prophecy/blob/master/Senior-Design-Files/Final-Files/User%20Manual.pdf)
 
